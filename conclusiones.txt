@@ -1,0 +1,6 @@
+(adjunte un video de 1 minuto para que se vea corriendo)
+(en mi cuenta de GitHub hay mas proyectos con otras herramientas, pueden revisar tambien)
+
+-Serenity es fuerte en relación a sus diversos reportes que se puede generar.
+-Serenity maneja un patron de ScreenPlay que lo hace ordenado y escalable.
+-Serenity también se usa para la automatización de API.
